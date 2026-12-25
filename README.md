@@ -63,8 +63,8 @@ A platform concept connecting farmers and customers, with mandi-market informati
   <img src="./farmconnect.gif" width="88%" alt="Farm-Connect project demo" />
 </p>
 
-### 🧪 [OpenTrain Studio — Model Training Workbench](https://github.com/manishn1877)
-Exploring practical workflows for fine-tuning, experiment management, model evaluation, and efficient training.
+### 🧪 OpenTrain Studio — Model Training Workbench
+A personal project exploring fine-tuning workflows, experiment management, model evaluation, and efficient training.
 
 <p align="center">
   <img src="./opentrain.gif" width="88%" alt="OpenTrain Studio project demo" />
