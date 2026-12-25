@@ -70,18 +70,19 @@ A personal project exploring fine-tuning workflows, experiment management, model
   <img src="./opentrain.gif" width="88%" alt="OpenTrain Studio project demo" />
 </p>
 
-## GitHub statistics
-
-These cards are generated from public GitHub activity and refresh independently. Counts can differ from GitHub's contribution graph because private activity and some cross-repository activity are not public.
+## 📊 GitHub Stats
 
 <p align="center">
-  <img height="190" src="https://github-readme-stats.vercel.app/api?username=manishn1877&show_icons=true&include_all_commits=true&count_private=false&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub statistics including commits, stars, pull requests, and issues" />
+  <img height="180" src="https://github-readme-stats.vercel.app/api?username=manishn1877&show_icons=true&theme=tokyonight&hide_border=true&border_radius=12&rank_icon=github&include_all_commits=true" alt="GitHub stats — commits, stars, pull requests and issues" />
+  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=manishn1877&layout=compact&theme=tokyonight&hide_border=true&border_radius=12&langs_count=8" alt="Most used programming languages" />
 </p>
+
 <p align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=manishn1877&layout=donut-vertical&langs_count=8&theme=tokyonight&hide_border=true" alt="Most used programming languages" />
+  <img src="https://streak-stats.demolab.com?user=manishn1877&theme=tokyonight&hide_border=true&border_radius=12" alt="GitHub contribution streak" />
 </p>
+
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=manishn1877&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=manishn1877&theme=tokyo-night&hide_border=true&area=true&radius=12" width="96%" alt="GitHub contribution graph" />
 </p>
 
 ## Currently exploring
